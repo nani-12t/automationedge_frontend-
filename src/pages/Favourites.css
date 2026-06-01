@@ -1,0 +1,249 @@
+.favourites-page {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.fav-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.fav-header h1 {
+  font-size: 38px;
+  color: #e4b84d;
+  margin-bottom: 8px;
+}
+
+.fav-header p {
+  color: var(--text-muted);
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.empty-fav {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-muted);
+  transition: color 0.3s ease;
+}
+
+.empty-icon {
+  font-size: 60px;
+  display: block;
+  margin-bottom: 20px;
+  opacity: 0.4;
+}
+
+.empty-fav h3 {
+  font-size: 22px;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+.empty-fav p {
+  font-size: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.fav-count {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  color: #e4b84d;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  display: inline-block;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.fav-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.fav-card {
+  background: var(--bg-card-gradient);
+  border: 2px solid;
+  border-radius: 18px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.fav-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px var(--shadow-color);
+}
+
+.fav-card-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.fav-player-avatar {
+  font-size: 35px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.fav-player-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fav-player-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.fav-player-role {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--bg-secondary);
+  padding: 3px 10px;
+  border-radius: 20px;
+  display: inline-block;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.fav-player-team {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.remove-fav-btn {
+  background: #e74c3c22;
+  border: 1px solid #e74c3c55;
+  color: #e74c3c;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.remove-fav-btn:hover {
+  background: #e74c3c;
+  color: white;
+  transform: scale(1.1);
+}
+
+.fav-player-stats {
+  display: flex;
+  gap: 10px;
+}
+
+.fav-stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: var(--bg-secondary);
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.fav-stat-label {
+  font-size: 10px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.fav-stat-value {
+  font-size: 16px;
+  font-weight: 800;
+  color: #e4b84d;
+}
+
+.fav-player-stats-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 15px;
+  transition: border-color 0.3s ease;
+}
+
+.summary-title {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.fav-season-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.fav-season-grid .speed-mini {
+  grid-column: span 2;
+}
+
+.fav-mini-box {
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  padding: 6px 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  min-height: 48px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.fav-mini-val {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--text-primary);
+  transition: color 0.3s ease;
+}
+
+.fav-mini-val.speed {
+  font-size: 11px;
+}
+
+.fav-mini-lbl {
+  font-size: 9px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-top: 1px;
+  text-align: center;
+  transition: color 0.3s ease;
+}

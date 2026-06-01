@@ -1,0 +1,230 @@
+.home-page {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.hero-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--hero-gradient);
+  border-radius: 20px;
+  margin-bottom: 40px;
+  border: 2px solid #e4b84d;
+  transition: background 0.3s ease;
+}
+
+.ipl-logo-big {
+  font-size: 80px;
+  margin-bottom: 20px;
+  animation: bounceIn 1s ease;
+}
+
+@keyframes bounceIn {
+  0% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.hero-title {
+  font-size: 56px;
+  color: #e4b84d;
+  margin: 0 0 10px 0;
+  font-weight: 900;
+  letter-spacing: 4px;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+  transition: color 0.3s ease;
+}
+
+.hero-desc {
+  font-size: 16px;
+  color: var(--text-secondary);
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+  line-height: 1.8;
+  transition: color 0.3s ease;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: #e4b84d;
+  color: #1a1a2e;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #f5cc6a;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(228, 184, 77, 0.5);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #e4b84d;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+  border: 2px solid #e4b84d;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: #e4b84d;
+  color: #1a1a2e;
+  transform: translateY(-3px);
+}
+
+.stats-section {
+  margin-bottom: 40px;
+}
+
+.stats-section h2 {
+  font-size: 28px;
+  color: #e4b84d;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: var(--bg-card-gradient);
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  padding: 30px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--border-hover);
+}
+
+.stat-number {
+  font-size: 48px;
+  font-weight: 900;
+  color: #e4b84d;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: var(--text-muted);
+  transition: color 0.3s ease;
+}
+
+.about-section {
+  margin-bottom: 40px;
+}
+
+.about-section h2 {
+  font-size: 28px;
+  color: #e4b84d;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.about-card {
+  background: var(--bg-card-gradient);
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  padding: 25px;
+  transition: all 0.3s ease;
+}
+
+.about-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-4px);
+}
+
+.about-icon {
+  font-size: 36px;
+  display: block;
+  margin-bottom: 12px;
+  color: #e4b84d;
+}
+
+.about-card h3 {
+  color: #e4b84d;
+  margin: 0 0 10px 0;
+  font-size: 18px;
+}
+
+.about-card p {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.quicklinks-section h2 {
+  font-size: 28px;
+  color: #e4b84d;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.quicklinks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.quicklink-card {
+  background: var(--bg-card-gradient);
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  padding: 25px 15px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--text-secondary);
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.quicklink-card span:first-child {
+  font-size: 30px;
+}
+
+.quicklink-card:hover {
+  border-color: var(--border-hover);
+  color: #e4b84d;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(228, 184, 77, 0.2);
+}

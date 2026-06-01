@@ -1,0 +1,239 @@
+.points-table-page {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.pt-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.pt-header h1 {
+  font-size: 38px;
+  color: #e4b84d;
+  margin-bottom: 8px;
+}
+
+.pt-header p {
+  color: var(--text-muted);
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.pt-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.sort-buttons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.sort-buttons span {
+  color: var(--text-muted);
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.sort-btn {
+  background: var(--bg-secondary);
+  border: 2px solid var(--border-color);
+  color: var(--text-secondary);
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.sort-btn:hover {
+  border-color: #e4b84d;
+  color: #e4b84d;
+}
+
+.sort-btn.active {
+  background: #e4b84d;
+  color: #1a1a2e;
+  border-color: #e4b84d;
+  font-weight: 700;
+}
+
+.playoffs-notice {
+  background: var(--playoffs-gradient);
+  border: 1px solid #27ae60;
+  color: #27ae60;
+  border-radius: 10px;
+  padding: 10px 18px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.table-container {
+  overflow-x: auto;
+  border-radius: 15px;
+  border: 1px solid var(--border-color);
+  transition: border-color 0.3s ease;
+}
+
+.points-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-secondary);
+  transition: background-color 0.3s ease;
+}
+
+.points-table thead tr {
+  background: var(--bg-card-gradient);
+  border-bottom: 2px solid var(--border-color);
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.points-table th {
+  padding: 15px 12px;
+  text-align: center;
+  color: #e4b84d;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.points-table th:nth-child(2) {
+  text-align: left;
+}
+
+.points-table td {
+  padding: 15px 12px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 14px;
+  border-bottom: 1px solid var(--border-color);
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.points-table td:nth-child(2) {
+  text-align: left;
+}
+
+.team-row {
+  transition: background 0.2s ease;
+}
+
+.team-row:hover {
+  background: var(--bg-card-hover);
+}
+
+.qualifier-row {
+  border-left: 3px solid #27ae60;
+}
+
+.qualifier-badge {
+  background: #27ae60;
+  color: white;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.rank-num {
+  color: var(--text-muted);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.team-cell-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.team-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.team-full-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.team-short-name {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.won-cell {
+  color: #27ae60 !important;
+  font-weight: 700;
+}
+
+.lost-cell {
+  color: #e74c3c !important;
+  font-weight: 700;
+}
+
+.nrr-cell.positive {
+  color: #27ae60 !important;
+  font-weight: 600;
+}
+
+.nrr-cell.negative {
+  color: #e74c3c !important;
+  font-weight: 600;
+}
+
+.points-cell {
+  font-size: 18px !important;
+  font-weight: 900 !important;
+  color: #e4b84d !important;
+}
+
+.legend {
+  display: flex;
+  gap: 20px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+  transition: color 0.3s ease;
+}
+
+.legend-color {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+}
+
+.legend-color.qualifier {
+  background: #27ae60;
+}
+
+.legend-color.eliminated {
+  background: #e74c3c;
+}
